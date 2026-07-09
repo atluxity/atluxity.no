@@ -1,0 +1,31 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Hans-Petter Fjeld",
+  "alternateName": "Atluxity",
+  "url": "https://atluxity.no/",
+  "image": "https://atluxity.no/assets/profile.png",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Oslo",
+    "addressCountry": "NO"
+  },
+  "knowsAbout": [
+    "Information security",
+    "Open communities",
+    "Public knowledge",
+    "Photography"
+  ],
+  "sameAs": [
+    "https://github.com/atluxity",
+    "https://infosec.exchange/@atluxity/",
+    "https://www.linkedin.com/in/hanspetterfjeld/",
+    "https://keybase.io/atluxity",
+    "https://commons.wikimedia.org/wiki/User:Atluxity",
+    "https://no.wikipedia.org/wiki/Bruker:Atluxity",
+    "https://www.flickr.com/photos/atluxity/",
+    "https://steamcommunity.com/id/atluxity",
+    "https://youtube.com/@atluxity"
+  ],
+  "@id": "https://atluxity.no/#person"
+}

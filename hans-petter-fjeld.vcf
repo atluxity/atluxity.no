@@ -1,0 +1,14 @@
+BEGIN:VCARD
+VERSION:4.0
+FN:Hans-Petter Fjeld
+N:Fjeld;Hans-Petter;;;
+NICKNAME:Atluxity
+TEL;TYPE=cell,voice,text;VALUE=uri:tel:+4795728209
+NOTE:Signal preferred; SMS and calls are also fine.
+ADR;TYPE=home:;;;Oslo;;;Norway
+URL:https://atluxity.no/
+URL:https://github.com/atluxity
+URL:https://infosec.exchange/@atluxity/
+URL:https://www.linkedin.com/in/hanspetterfjeld/
+URL:https://commons.wikimedia.org/wiki/User:Atluxity
+END:VCARD

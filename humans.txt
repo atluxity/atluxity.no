@@ -1,0 +1,14 @@
+/* TEAM */
+Name: Hans-Petter Fjeld
+Handle: Atluxity
+Site: https://atluxity.no/
+Location: Oslo, Norway
+
+/* SITE */
+Standards: HTML, CSS, JavaScript
+Privacy: No cookies, no analytics, no third-party assets
+Accessibility: Semantic HTML, keyboard focus, reduced-motion handling
+
+/* INSPIRATION */
+Visual inspiration: XScreenSaver Hex Trail by Jamie Zawinski.
+Implementation: Clean-room canvas animation for this site; no upstream source code copied.

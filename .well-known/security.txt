@@ -1,0 +1,5 @@
+# Security contact for atluxity.no
+Contact: mailto:styret@hackeriet.no
+Expires: 2027-07-01T00:00:00Z
+Canonical: https://atluxity.no/.well-known/security.txt
+Preferred-Languages: en, nb
