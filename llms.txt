@@ -8,7 +8,6 @@ This site is intended to be read as a personal calling card. It has no analytics
 
 - [Homepage](https://atluxity.no/): Short personal introduction, selected work/community summary, contact note, and verified profile links.
 - [Experience](https://atluxity.no/experience.html): Expanded work, community, Wikimedia/Wikipedia, and earlier experience timeline with context links.
-- [Now](https://atluxity.no/now.html): Short current-focus note, less formal than the experience timeline.
 
 ## Site metadata
 

@@ -14,7 +14,6 @@ A small static personal website for Hans-Petter Fjeld / Atluxity.
 
 - `index.html` - the homepage content.
 - `experience.html` - the public experience timeline.
-- `now.html` - a short current-focus page.
 - `404.html` - custom not-found page.
 - `styles.css` - layout, typography, color, and responsive styles.
 - `assets/profile.png` - local profile image sourced from the user's Gravatar.
@@ -37,7 +36,7 @@ Then open `http://127.0.0.1:8000/`.
 
 Deployment requirements:
 
-- Serve `index.html`, `experience.html`, `now.html`, `404.html`, and the metadata files from the site root.
+- Serve `index.html`, `experience.html`, `404.html`, and the metadata files from the site root.
 - Serve the `assets/` directory and `favicon.ico` unchanged.
 - Serve `.well-known/security.txt` from `https://atluxity.no/.well-known/security.txt`.
 - Configure `404.html` as the not-found page and make sure missing URLs return HTTP 404, not HTTP 200.
